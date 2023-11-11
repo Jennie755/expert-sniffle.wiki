@@ -1,7 +1,7 @@
 # Heading 1
 Here is my text.
 
-| Animals | Uses |
+| Animals | Problem |
 --- | ---
 | Goat | offers provisional headache |
 | Cat | Gives stomach pain |
